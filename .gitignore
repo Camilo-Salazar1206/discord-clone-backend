@@ -1,0 +1,12 @@
+target/
+data/
+*.class
+.claude/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Sistema operativo
+.DS_Store
